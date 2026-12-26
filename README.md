@@ -4,7 +4,7 @@
 
 I study **audio-visual speaker diarization** and **3D computer vision**. Before joining Zhejiang University, I worked on laser alignment at the National Robotarium in Edinburgh and earned my PhD at Ocean University of China.
 
-[Academic homepage](https://shaoxiang23.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=dtqh5RQAAAAJ) · [ORCID](https://orcid.org/0000-0001-6836-284X) · [Email](mailto:guoshaoxiang@zju.edu.cn)
+[Academic homepage](https://shaoxiang23.github.io/?lang=en) · [中文主页](https://shaoxiang23.github.io/?lang=zh) · [Google Scholar](https://scholar.google.com/citations?user=dtqh5RQAAAAJ) · [ORCID](https://orcid.org/0000-0001-6836-284X) · [Email](mailto:guoshaoxiang@zju.edu.cn)
 
 ### First-author papers
 
