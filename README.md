@@ -2,7 +2,9 @@
 
 I am a postdoctoral researcher at **Zhejiang University** in Hangzhou. My research focuses on multimodal learning, particularly audio and video.
 
-[Homepage](https://shaoxiang23.github.io/?lang=en) · [中文主页](https://shaoxiang23.github.io/?lang=zh) · [Publications](https://shaoxiang23.github.io/publications/) · [CV](https://shaoxiang23.github.io/cv/) · [Google Scholar](https://scholar.google.com/citations?user=dtqh5RQAAAAJ) · [ORCID](https://orcid.org/0000-0001-6836-284X) · [Email](mailto:guoshaoxiang@zju.edu.cn)
+[Homepage](https://shaoxiang23.github.io/?lang=en) · [中文主页](https://shaoxiang23.github.io/?lang=zh) · [Publications](https://shaoxiang23.github.io/publications/) · [Google Scholar](https://scholar.google.com/citations?user=dtqh5RQAAAAJ) · [ORCID](https://orcid.org/0000-0001-6836-284X) · [Email](mailto:guoshaoxiang@zju.edu.cn)
+
+[Curriculum vitae](https://shaoxiang23.github.io/cv/) · [English CV (PDF)](https://shaoxiang23.github.io/files/Shaoxiang-Guo-CV-EN.pdf) · [中文简历 (PDF)](https://shaoxiang23.github.io/files/Shaoxiang-Guo-CV-ZH.pdf)
 
 [![Hangzhou, Edinburgh and Qingdao](./signal.svg)](https://shaoxiang23.github.io/#experience)
 
