@@ -6,7 +6,7 @@ I am a postdoctoral researcher at **Zhejiang University** in Hangzhou. My resear
 
 [![Hangzhou, Edinburgh and Qingdao](./signal.svg)](https://shaoxiang23.github.io/#experience)
 
-I completed my PhD in 2024 at **Ocean University of China** in Qingdao, where I studied 3D hand pose estimation. Before joining Zhejiang University, I worked on automatic laser alignment at **The National Robotarium** in Edinburgh.
+I received my PhD from **Ocean University of China** in 2024. My research in Qingdao spanned underwater vision, robotics, 3D reconstruction and hand pose estimation. At **The National Robotarium** in Edinburgh, I worked on machine learning and pattern recognition as part of the EPSRC-funded [DeMILIO project](https://gtr.ukri.org/projects?ref=EP%2FV051164%2F1).
 
 ### Selected Papers
 
@@ -25,7 +25,7 @@ Graph convolutions connect neighboring joints, while attention links distant fin
 **[Graph-based hand pose estimation](https://doi.org/10.1109/TCSVT.2020.3004453)** · IEEE TCSVT, 2021  
 We combine a graph network’s pose estimate with a second prediction based on joint geometry.
 
-[All publications](https://shaoxiang23.github.io/publications/) · [Research videos](https://shaoxiang23.github.io/#demo)
+[All publications](https://shaoxiang23.github.io/publications/) · [Research videos](https://shaoxiang23.github.io/#demo) · [Honors](https://shaoxiang23.github.io/#honors) · [Snow at West Lake · Photography](https://shaoxiang23.github.io/photos/)
 
 <details>
 <summary>Photographs</summary>
