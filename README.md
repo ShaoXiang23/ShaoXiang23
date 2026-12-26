@@ -1,31 +1,31 @@
 # Shaoxiang Guo &nbsp; 郭少翔
 
-I’m a postdoctoral researcher at **Zhejiang University** in Hangzhou. I study multimodal learning, with a focus on audio and video.
+I am a postdoctoral researcher at **Zhejiang University** in Hangzhou. My research focuses on multimodal learning, particularly audio and video.
 
 [Homepage](https://shaoxiang23.github.io/?lang=en) · [中文主页](https://shaoxiang23.github.io/?lang=zh) · [Publications](https://shaoxiang23.github.io/publications/) · [CV](https://shaoxiang23.github.io/cv/) · [Google Scholar](https://scholar.google.com/citations?user=dtqh5RQAAAAJ) · [ORCID](https://orcid.org/0000-0001-6836-284X) · [Email](mailto:guoshaoxiang@zju.edu.cn)
 
 [![Hangzhou, Edinburgh and Qingdao](./signal.svg)](https://shaoxiang23.github.io/#experience)
 
-Before moving to Hangzhou, I worked on laser alignment at **The National Robotarium** in Edinburgh. I received my PhD from **Ocean University of China** in Qingdao, where I studied 3D hand pose.
+I completed my PhD in 2024 at **Ocean University of China** in Qingdao, where I studied 3D hand pose estimation. Before joining Zhejiang University, I worked on automatic laser alignment at **The National Robotarium** in Edinburgh.
 
-### First-author papers
+### Selected Papers
 
 **[Laser resonator alignment](https://doi.org/10.1016/j.patcog.2026.113145)** · Pattern Recognition, 2026  
-[Compare four beam profiles](https://shaoxiang23.github.io/#optics) from our lab setup. [Data & video](https://researchportal.hw.ac.uk/en/datasets/laser-resonator-beam-alignment-dataset-subset/)
+We trained a model on images from one laser resonator and tested it on a second. [Beam comparisons](https://shaoxiang23.github.io/#optics) · [Data & video](https://researchportal.hw.ac.uk/en/datasets/laser-resonator-beam-alignment-dataset-subset/)
 
 **[3D hand reconstruction](https://doi.org/10.1016/j.knosys.2026.115583)** · Knowledge-Based Systems, 2026  
-We estimate a hand’s shape and position in camera space from one image.
+We use a virtual second view during training to recover a hand’s shape and position from a single image.
 
 **[CLIP-Hand3D](https://doi.org/10.1145/3581783.3612390)** · ACM Multimedia, 2023  
-[Which joint is closest to the camera?](https://shaoxiang23.github.io/#joints) [Demo & code](https://github.com/ShaoXiang23/CLIP_Hand_Demo) · [Open paper](https://arxiv.org/abs/2309.16140)
+We train an image encoder using descriptions of the relative positions of hand joints. [Interactive example](https://shaoxiang23.github.io/#joints) · [Demo & code](https://github.com/ShaoXiang23/CLIP_Hand_Demo) · [Open paper](https://arxiv.org/abs/2309.16140)
 
 **[Feature interaction for 3D hand pose](https://doi.org/10.1109/TCSVT.2022.3142787)** · IEEE TCSVT, 2022  
 Graph convolutions connect neighboring joints, while attention links distant fingers.
 
 **[Graph-based hand pose estimation](https://doi.org/10.1109/TCSVT.2020.3004453)** · IEEE TCSVT, 2021  
-We combine a pose predicted from the joint graph with a second estimate based on 3D geometry.
+We combine a graph network’s pose estimate with a second prediction based on joint geometry.
 
-[All publications](https://shaoxiang23.github.io/publications/) · [Six research videos](https://shaoxiang23.github.io/#demo)
+[All publications](https://shaoxiang23.github.io/publications/) · [Research videos](https://shaoxiang23.github.io/#demo)
 
 <details>
 <summary>Photographs</summary>
