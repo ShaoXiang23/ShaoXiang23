@@ -8,24 +8,17 @@ I am a postdoctoral researcher at **Zhejiang University** in Hangzhou. My resear
 
 [![Hangzhou, Edinburgh and Qingdao](./signal.svg)](https://shaoxiang23.github.io/#experience)
 
-I received my PhD from **Ocean University of China** in 2024. My research in Qingdao spanned underwater vision, robotics, 3D reconstruction and hand pose estimation. At **The National Robotarium** in Edinburgh, I worked on machine learning and pattern recognition as part of the EPSRC-funded [DeMILIO project](https://gtr.ukri.org/projects?ref=EP%2FV051164%2F1).
+I received my MEng and PhD from **Ocean University of China** in 2020 and 2024. Prof. Junyu Dong supervised both degrees. My research in Qingdao spanned underwater vision, robotics, 3D reconstruction and hand pose estimation. At **The National Robotarium**, a joint centre of Heriot-Watt University and the University of Edinburgh, I worked on machine learning and pattern recognition as part of the EPSRC-funded [DeMILIO project](https://gtr.ukri.org/projects?ref=EP%2FV051164%2F1).
 
 ### Selected Papers
 
-**[Laser resonator alignment](https://doi.org/10.1016/j.patcog.2026.113145)** · Pattern Recognition, 2026  
-We trained a model on images from one laser resonator and tested it on a second. [Beam comparisons](https://shaoxiang23.github.io/#optics) · [Data & video](https://researchportal.hw.ac.uk/en/datasets/laser-resonator-beam-alignment-dataset-subset/)
-
-**[3D hand reconstruction](https://doi.org/10.1016/j.knosys.2026.115583)** · Knowledge-Based Systems, 2026  
-We use a virtual second view during training to recover a hand’s shape and position from a single image.
-
-**[CLIP-Hand3D](https://doi.org/10.1145/3581783.3612390)** · ACM Multimedia, 2023  
-We train an image encoder using descriptions of the relative positions of hand joints. [Interactive example](https://shaoxiang23.github.io/#joints) · [Demo & code](https://github.com/ShaoXiang23/CLIP_Hand_Demo) · [Open paper](https://arxiv.org/abs/2309.16140)
-
-**[Feature interaction for 3D hand pose](https://doi.org/10.1109/TCSVT.2022.3142787)** · IEEE TCSVT, 2022  
-Graph convolutions connect neighboring joints, while attention links distant fingers.
-
-**[Graph-based hand pose estimation](https://doi.org/10.1109/TCSVT.2020.3004453)** · IEEE TCSVT, 2021  
-We combine a graph network’s pose estimate with a second prediction based on joint geometry.
+| Venue | Paper and authors |
+| --- | --- |
+| Pattern Recognition · 2026 | **[A two-stage learning framework with a beam image dataset for automatic laser resonator alignment](https://shaoxiang23.github.io/publications/#alignment)**<br>**Shaoxiang Guo**, Donald Risbridger, David A. Robb, Xianwen Kong, M. J. Daniel Esser, Michael J. Chantler, Richard M. Carter, Mustafa Suphi Erden · Joint first authorship with Donald Risbridger |
+| Knowledge-Based Systems · 2026 | **[Camera-Space hand mesh reconstruction from a monocular image via pseudo stereo perception](https://shaoxiang23.github.io/publications/#stereo)**<br>**Shaoxiang Guo**, Qing Cai, Wankun Chen, Jingyi Sun, Hui Yu, Junyu Dong |
+| ACM Multimedia · 2023 | **[CLIP-Hand3D: Exploiting 3D Hand Pose Estimation via Context-Aware Prompting](https://shaoxiang23.github.io/publications/#cliphand)**<br>**Shaoxiang Guo**, Qing Cai, Lin Qi, Junyu Dong |
+| IEEE TCSVT · 2022 | **[3D Hand Pose Estimation From Monocular RGB With Feature Interaction Module](https://shaoxiang23.github.io/publications/#feature)**<br>**Shaoxiang Guo**, Eric Rigall, Yakun Ju, Junyu Dong |
+| IEEE TCSVT · 2021 | **[Graph-Based CNNs With Self-Supervised Module for 3D Hand Pose Estimation From Monocular RGB](https://shaoxiang23.github.io/publications/#graph)**<br>**Shaoxiang Guo**, Eric Rigall, Lin Qi, Xinghui Dong, Haiyan Li, Junyu Dong |
 
 [All publications](https://shaoxiang23.github.io/publications/) · [Research videos](https://shaoxiang23.github.io/#demo) · [Honors](https://shaoxiang23.github.io/#honors) · [Snow at West Lake · Photography](https://shaoxiang23.github.io/photos/)
 
